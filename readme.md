@@ -1,0 +1,1 @@
+This repository contains code for getting text data from Confluence pages using its Rest API.
